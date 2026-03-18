@@ -1,3 +1,7 @@
+# Learning REACT
+
+This Repo is a Learn Proccess in React w/ React Course from Mateus Batist in YouTube
+
 # Getting Started with Create React App
 
 This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
