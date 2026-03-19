@@ -71,4 +71,16 @@
 
     background-color: #44b5d12a;
     color: #44b5d1;
+
+    cursor: pointer;
+
+    transition: .3s ease-out;
+}
+
+.card-user--content .card .card-action button:hover {
+    background-color: #44b5d13a;
+}
+
+.card-user--content .card .card-action button:active {
+    transform: scale(1.1);
 }
