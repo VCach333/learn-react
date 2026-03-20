@@ -1,0 +1,21 @@
+button.event-btn {
+    padding: 1rem 2rem;
+    font-size: 1rem;
+    font-weight: 600;
+
+    border: none;
+    border-radius: .6rem;
+    background-color: #44b5d12f;
+    color: #44b5d1;
+    
+    transition: .3s;
+    cursor: pointer;
+}
+
+button.event-btn:hover {
+    background-color: #44b5d14f;
+}
+
+button.event-btn:active {
+    transform: scale(1.1);
+}

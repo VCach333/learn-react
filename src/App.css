@@ -24,6 +24,12 @@ body {
   justify-content: center;
 }
 
+.event--content {
+  margin-top: 4rem;
+  display: flex;
+  justify-content: center;
+}
+
 /*.App {
   text-align: center;
 }
