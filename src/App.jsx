@@ -1,7 +1,8 @@
 import './App.css';
 
 import CardUser from './components/CardUser'
-import Event from './components/Event'
+import BasicEvent from './components/BasicEvent'
+import FormEvent from './components/FromEvent'
 
 function App() {
 
@@ -15,7 +16,9 @@ function App() {
       </div>
 
       <div className="event--content">
-        <Event />
+        <BasicEvent />
+
+        <FormEvent />
       </div>
     </>
   );

@@ -1,0 +1,20 @@
+.form--content {
+    margin: 4rem 0;
+}
+
+.form--content form {
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+}
+
+.form--content form input {
+    border: none;
+    padding: 1rem;
+    border-radius: .6rem;
+}
+
+.form--content form button {
+    padding: .5rem;
+    font-size: 1rem;
+}

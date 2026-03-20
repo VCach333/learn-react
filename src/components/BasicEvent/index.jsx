@@ -1,5 +1,7 @@
 import './style.css'
 
+import GeneralButton from '../GeneralButton'
+
 function Event() {
 
     function showAlert() {
@@ -10,12 +12,12 @@ function Event() {
     return (
 
         <>
-            <button
-                className="event-btn"
+            <GeneralButton
+                className='event-btn'
                 onClick={showAlert}
-            >
-                Gatilho-Evento
-            </button>
+                label='Gatilho-Evento'
+                type='button'
+            />
         </>
     )
 }

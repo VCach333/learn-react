@@ -1,8 +1,4 @@
-button.event-btn {
-    padding: 1rem 2rem;
-    font-size: 1rem;
-    font-weight: 600;
-
+button {
     border: none;
     border-radius: .6rem;
     background-color: #44b5d12f;
@@ -12,10 +8,10 @@ button.event-btn {
     cursor: pointer;
 }
 
-button.event-btn:hover {
+button:hover {
     background-color: #44b5d14f;
 }
 
-button.event-btn:active {
+button:active {
     transform: scale(1.1);
 }
