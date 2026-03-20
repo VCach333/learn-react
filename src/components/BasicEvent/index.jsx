@@ -10,7 +10,6 @@ function Event() {
     }
 
     return (
-
         <>
             <GeneralButton
                 className='event-btn'

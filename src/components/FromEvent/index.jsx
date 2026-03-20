@@ -1,8 +1,8 @@
+import './style.css'
+
 import { useState } from 'react'
 
 import GeneralButton from '../GeneralButton'
-
-import './style.css'
 
 export default function FromEvent() {
 

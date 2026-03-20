@@ -1,5 +1,6 @@
 import './style.css'
 
+import GeneralButton from '../GeneralButton'
 import PropTypes from 'prop-types'
 
 function CardUser({ name, tel, age, func, pic }) {
@@ -27,7 +28,9 @@ function CardUser({ name, tel, age, func, pic }) {
                 </div>
 
                 <div className="card-action">
-                    <button>seguir</button>
+                    <GeneralButton
+                        label='seguir'
+                    />
                 </div>
 
             </div>

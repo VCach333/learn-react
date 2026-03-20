@@ -3,7 +3,6 @@ import './style.css'
 function GeneralButton({ type, label, onClick, className }) {
 
     return (
-
         <>
             <button
                 type={type}
@@ -18,7 +17,7 @@ function GeneralButton({ type, label, onClick, className }) {
 
 GeneralButton.defaultProps = {
     type: 'button',
-    className: 'aa',
+    className: '',
     onClick: ''
 }
 
