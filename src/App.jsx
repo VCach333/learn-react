@@ -30,7 +30,8 @@ function App() {
       </div>
 
       <div className="list-render--content">
-        <List itens={listItens}/>
+        <List title="Liguagens de Programação" itens={listItens}/>
+        <List itens={[]}/>
       </div>
     </>
   );
