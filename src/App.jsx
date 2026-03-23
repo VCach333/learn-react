@@ -3,9 +3,12 @@ import './App.css';
 import CardUser from './components/CardUser'
 import BasicEvent from './components/BasicEvent'
 import FormEvent from './components/FromEvent'
-import IfRender from './components/IfRender';
+import IfRender from './components/IfRender'
+import List from './components/List'
 
 function App() {
+
+  const listItens = ['React', 'Vue', 'Angular']
 
   return (
 
@@ -24,6 +27,10 @@ function App() {
 
       <div className="if-render--content">
         <IfRender/>
+      </div>
+
+      <div className="list-render--content">
+        <List itens={listItens}/>
       </div>
     </>
   );
