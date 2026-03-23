@@ -24,7 +24,8 @@ body {
   justify-content: center;
 }
 
-.event--content {
+.event--content,
+.if-render--content {
   margin-top: 4rem;
   display: flex;
   flex-direction: column;

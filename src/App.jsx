@@ -3,6 +3,7 @@ import './App.css';
 import CardUser from './components/CardUser'
 import BasicEvent from './components/BasicEvent'
 import FormEvent from './components/FromEvent'
+import IfRender from './components/IfRender';
 
 function App() {
 
@@ -19,6 +20,10 @@ function App() {
         <BasicEvent />
 
         <FormEvent />
+      </div>
+
+      <div className="if-render--content">
+        <IfRender/>
       </div>
     </>
   );
