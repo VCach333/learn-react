@@ -1,3 +1,5 @@
+import IfRender from '../../components/IfRender'
+
 function IfRenderPage() {
 
     return (

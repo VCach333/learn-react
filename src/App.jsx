@@ -1,6 +1,6 @@
 import './App.css';
 
-import { BrowserRouter as Router, Switch, Route, Link } from 'react-router-dom'
+import { BrowserRouter as Router, Routes, Route } from 'react-router-dom'
 
 /* pages imports */
 import HomePage from './pages/Home'
@@ -21,33 +21,15 @@ function App() {
 
         <Navbar />
 
-        <Switch>
+        <Routes>
 
-          <Route exact path="/">
-            <HomePage />
-          </Route>
-
-          <Route path="/cards">
-            <CardsPage />
-          </Route>
-
-          <Route path="/events">
-            <EventsPage />
-          </Route>
-
-          <Route path="/ifrender">
-            <IfRenderPage />
-          </Route>
-
-          <Route path="/lists">
-            <ListsPage />
-          </Route>
-
-          <Route path="/liftstate">
-            <LiftStatePage />
-          </Route>
-
-        </Switch>
+          <Route exact path="/" element={<HomePage />} />
+          <Route path="/cards" element={<CardsPage />} />
+          <Route path="/events" element={<EventsPage />} />
+          <Route path="/ifrender" element={<IfRenderPage />} />
+          <Route path="/lists" element={<ListsPage />} />
+          <Route path="/liftstate" element={<LiftStatePage />} />
+        </Routes>
 
       </Router>
     </>

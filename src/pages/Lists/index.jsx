@@ -1,3 +1,5 @@
+import List from '../../components/List'
+
 function ListsPage() {
 
     const listItens = ['React', 'Vue', 'Angular']
