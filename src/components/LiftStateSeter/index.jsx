@@ -1,4 +1,4 @@
-function LiftState({setName}) {
+function LiftStateSeter({setName}) {
 
     return(
         <div>
@@ -7,4 +7,4 @@ function LiftState({setName}) {
     )
 }
 
-export default LiftState
+export default LiftStateSeter

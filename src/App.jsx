@@ -7,7 +7,8 @@ import BasicEvent from './components/BasicEvent'
 import FormEvent from './components/FromEvent'
 import IfRender from './components/IfRender'
 import List from './components/List'
-import LiftState from './components/LiftState'
+import LiftStateSeter from './components/LiftStateSeter'
+import LiftStateGeter from './components/LiftStateGeter'
 
 function App() {
 
@@ -39,8 +40,8 @@ function App() {
       </div>
 
       <div className="lift-state--content">
-        <LiftState setName={setName} />
-        {name}
+        <LiftStateSeter setName={setName} />
+        <LiftStateGeter name={name} />
       </div>
     </>
   );
