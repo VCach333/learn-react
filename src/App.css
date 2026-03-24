@@ -26,7 +26,8 @@ body {
 
 .event--content,
 .if-render--content,
-.list-render--content {
+.list-render--content,
+.lift-state--content {
   margin: 4rem 0;
   display: flex;
   flex-direction: column;

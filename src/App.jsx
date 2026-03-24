@@ -1,14 +1,18 @@
 import './App.css';
 
+import {useState} from 'react'
+
 import CardUser from './components/CardUser'
 import BasicEvent from './components/BasicEvent'
 import FormEvent from './components/FromEvent'
 import IfRender from './components/IfRender'
 import List from './components/List'
+import LiftState from './components/LiftState'
 
 function App() {
 
   const listItens = ['React', 'Vue', 'Angular']
+  const [name, setName] = useState(null)
 
   return (
 
@@ -32,6 +36,11 @@ function App() {
       <div className="list-render--content">
         <List title="Liguagens de Programação" itens={listItens}/>
         <List itens={[]}/>
+      </div>
+
+      <div className="lift-state--content">
+        <LiftState setName={setName} />
+        {name}
       </div>
     </>
   );
