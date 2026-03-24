@@ -2,6 +2,7 @@ import './App.css';
 
 import { BrowserRouter as Router, Switch, Route, Link } from 'react-router-dom'
 
+/* pages imports */
 import HomePage from './pages/Home'
 import CardsPage from './pages/Cards'
 import EventsPage from './pages/Events'
@@ -9,63 +10,46 @@ import IfRenderPage from './pages/IfRender'
 import ListsPage from './pages/Lists'
 import LiftStatePage from './pages/LiftState'
 
+/* components imports */
+import Navbar from './components/Navbar'
+
 function App() {
 
   return (
     <>
-      <nav>
-        <Router>
-          <ul>
-            <li>
-              <Link to="/">Início</Link>
-            </li>
-            <li>
-              <Link to="/cards">Cards</Link>
-            </li>
-            <li>
-              <Link to="/events">Eventos</Link>
-            </li>
-            <li>
-              <Link to="/ifrender">If Render</Link>
-            </li>
-            <li>
-              <Link to="/lists">Listas</Link>
-            </li>
-            <li>
-              <Link to="/liftstate">Lift State</Link>
-            </li>
-          </ul>
+      <Router>
 
-          <Switch>
+        <Navbar />
 
-            <Route exact path="/">
-              <HomePage />
-            </Route>
+        <Switch>
 
-            <Route path="/cards">
-              <CardsPage />
-            </Route>
+          <Route exact path="/">
+            <HomePage />
+          </Route>
 
-            <Route path="/events">
-              <EventsPage />
-            </Route>
+          <Route path="/cards">
+            <CardsPage />
+          </Route>
 
-            <Route path="/ifrender">
-              <IfRenderPage />
-            </Route>
+          <Route path="/events">
+            <EventsPage />
+          </Route>
 
-            <Route path="/lists">
-              <ListsPage />
-            </Route>
+          <Route path="/ifrender">
+            <IfRenderPage />
+          </Route>
 
-            <Route path="/liftstate">
-              <LiftStatePage />
-            </Route>
+          <Route path="/lists">
+            <ListsPage />
+          </Route>
 
-          </Switch>
+          <Route path="/liftstate">
+            <LiftStatePage />
+          </Route>
 
-        </Router>
-      </nav>
+        </Switch>
+
+      </Router>
     </>
   );
 }
