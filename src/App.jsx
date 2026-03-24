@@ -1,48 +1,71 @@
 import './App.css';
 
-import {useState} from 'react'
+import { BrowserRouter as Router, Switch, Route, Link } from 'react-router-dom'
 
-import CardUser from './components/CardUser'
-import BasicEvent from './components/BasicEvent'
-import FormEvent from './components/FromEvent'
-import IfRender from './components/IfRender'
-import List from './components/List'
-import LiftStateSeter from './components/LiftStateSeter'
-import LiftStateGeter from './components/LiftStateGeter'
+import HomePage from './pages/Home'
+import CardsPage from './pages/Cards'
+import EventsPage from './pages/Events'
+import IfRenderPage from './pages/IfRender'
+import ListsPage from './pages/Lists'
+import LiftStatePage from './pages/LiftState'
 
 function App() {
 
-  const listItens = ['React', 'Vue', 'Angular']
-  const [name, setName] = useState(null)
-
   return (
-
     <>
-      <div id="cards-user--content">
-        <CardUser func="UI/UX" />
-        <CardUser name="Vlamdir Cach" tel="945217566" age={25} func="Software Enginner" pic="vladmir.png" />
-        <CardUser name="Vlamdir Cach Dev" tel="950340779" age={23} func="Web Developer" pic="vladmir.jpg" />
-      </div>
+      <nav>
+        <Router>
+          <ul>
+            <li>
+              <Link to="/">Início</Link>
+            </li>
+            <li>
+              <Link to="/cards">Cards</Link>
+            </li>
+            <li>
+              <Link to="/events">Eventos</Link>
+            </li>
+            <li>
+              <Link to="/ifrender">If Render</Link>
+            </li>
+            <li>
+              <Link to="/lists">Listas</Link>
+            </li>
+            <li>
+              <Link to="/liftstate">Lift State</Link>
+            </li>
+          </ul>
 
-      <div className="event--content">
-        <BasicEvent />
+          <Switch>
 
-        <FormEvent />
-      </div>
+            <Route exact path="/">
+              <HomePage />
+            </Route>
 
-      <div className="if-render--content">
-        <IfRender/>
-      </div>
+            <Route path="/cards">
+              <CardsPage />
+            </Route>
 
-      <div className="list-render--content">
-        <List title="Liguagens de Programação" itens={listItens}/>
-        <List itens={[]}/>
-      </div>
+            <Route path="/events">
+              <EventsPage />
+            </Route>
 
-      <div className="lift-state--content">
-        <LiftStateSeter setName={setName} />
-        <LiftStateGeter name={name} />
-      </div>
+            <Route path="/ifrender">
+              <IfRenderPage />
+            </Route>
+
+            <Route path="/lists">
+              <ListsPage />
+            </Route>
+
+            <Route path="/liftstate">
+              <LiftStatePage />
+            </Route>
+
+          </Switch>
+
+        </Router>
+      </nav>
     </>
   );
 }
