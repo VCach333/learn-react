@@ -3,6 +3,7 @@ import './style.css'
 import { useState } from 'react'
 
 import GeneralButton from '../GeneralButton'
+import GeneralInput from '../GeneralInput'
 
 export default function FromEvent() {
 
@@ -17,10 +18,11 @@ export default function FromEvent() {
 
         <div className="form--content">
             <form onSubmit={createUser}>
-                <input
-                    type="text"
-                    placeholder="nome.."
-                    onChange={(elem) => setUserName(elem.target.value)}
+                
+                <GeneralInput
+                    type='text'
+                    placeholder='nome..'
+                    onChange={(event) => setUserName(event.target.value)}
                 />
 
                 <GeneralButton

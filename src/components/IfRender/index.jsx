@@ -1,5 +1,6 @@
 import { useState } from 'react'
 import GeneralButton from '../GeneralButton'
+import GeneralInput from '../GeneralInput'
 
 function IfRender() {
 
@@ -24,7 +25,7 @@ function IfRender() {
         <div>
             <h2>Cadastre o seu email:</h2>
             <form>
-                <input
+                <GeneralInput
                     type="email"
                     placeholder="seu email"
                     onChange={(event) => setEmail(event.target.value)}
